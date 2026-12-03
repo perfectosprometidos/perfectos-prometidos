@@ -1,8 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
     <loc>https://perfectosprometidos.com/</loc>
+  </url>
+
+  <url>
+    <loc>https://perfectosprometidos.com/wedding-planner-galicia.html</loc>
+  </url>
+
+  <url>
+    <loc>https://perfectosprometidos.com/wedding-planner-madrid.html</loc>
+  </url>
+
+  <url>
+    <loc>https://perfectosprometidos.com/domingo-boda-sin-prisa.html</loc>
+  </url>
+
+  <url>
+    <loc>https://perfectosprometidos.com/experiencia.html</loc>
+  </url>
+
+  <url>
+    <loc>https://perfectosprometidos.com/organizacion.html</loc>
+  </url>
+
+  <url>
+    <loc>https://perfectosprometidos.com/mirada_editorial.html</loc>
+  </url>
+
+  <url>
+    <loc>https://perfectosprometidos.com/direccion_editorial.html</loc>
   </url>
 
   <url>
@@ -32,6 +60,7 @@
   <url>
     <loc>https://perfectosprometidos.com/post-06-tendencias-vestidos-novia-2026.html</loc>
   </url>
+
   <url>
     <loc>https://perfectosprometidos.com/post-07-pazos-bodas-galicia.html</loc>
   </url>
@@ -45,31 +74,19 @@
   </url>
 
   <url>
- <loc>https://perfectosprometidos.com/post-10-como-organizar-boda-elegante-galicia-madrid.html</loc>
+    <loc>https://perfectosprometidos.com/post-10-como-organizar-boda-elegante-galicia-madrid.html</loc>
   </url>
 
   <url>
     <loc>https://perfectosprometidos.com/post-11-casarse-en-un-pazo-galicia.html</loc>
   </url>
-<url>
-  <loc>https://perfectosprometidos.com/como-elegir-wedding-planner-galicia.html</loc>
-</url>
+
   <url>
-  <loc>https://perfectosprometidos.com/post-13-errores-organizar-boda-galicia.html</loc>
-</url>
-  <url>
-    <loc>https://perfectosprometidos.com/wedding-planner-galicia.html</loc>
+    <loc>https://perfectosprometidos.com/como-elegir-wedding-planner-galicia.html</loc>
   </url>
 
   <url>
-    <loc>https://perfectosprometidos.com/wedding-planner-madrid.html</loc>
+    <loc>https://perfectosprometidos.com/post-13-errores-organizar-boda-galicia.html</loc>
   </url>
 
-  <url>
-    <loc>https://perfectosprometidos.com/mirada_editorial.html</loc>
-  </url>
-
-  <url>
-    <loc>https://perfectosprometidos.com/direccion_editorial.html</loc>
-  </url>
 </urlset>
