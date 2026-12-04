@@ -28,36 +28,87 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
- "@type": "ProfessionalService",
+  "@type": "LocalBusiness",
+  "@id": "https://perfectosprometidos.com/#organization",
   "name": "Perfectos Prometidos",
   "url": "https://perfectosprometidos.com/",
-"image": "https://perfectosprometidos.com/assets/images/hero/PP-HOME-original-escritorio.webp",
+  "image": "https://perfectosprometidos.com/assets/images/hero/PP-HOME-original-escritorio.webp",
   "logo": "https://perfectosprometidos.com/pp-logo-circle-512.png",
-  "description": "Wedding planner en Galicia y Madrid especializado en bodas de lujo, diseño editorial y celebraciones exclusivas en pazos y fincas privadas.",
+  "description": "Wedding planner en Galicia y Madrid especializado en bodas de lujo, dirección editorial, bodas de domingo y celebraciones en pazos y fincas privadas.",
   "email": "ac@perfectosprometidos.com",
   "priceRange": "€€€",
-"areaServed": [
-  {
-    "@type": "AdministrativeArea",
-    "name": "Galicia"
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Vigo",
+    "addressRegion": "Galicia",
+    "addressCountry": "ES"
   },
-  {
-    "@type": "AdministrativeArea",
-    "name": "Madrid"
-  }
-],
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "name": "Galicia"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Madrid"
+    },
+    {
+      "@type": "City",
+      "name": "Vigo"
+    },
+    {
+      "@type": "City",
+      "name": "Pontevedra"
+    },
+    {
+      "@type": "City",
+      "name": "Santiago de Compostela"
+    },
+    {
+      "@type": "City",
+      "name": "A Coruña"
+    }
+  ],
   "founder": {
     "@type": "Person",
-    "name": "Antonio Calzas"
+    "@id": "https://perfectosprometidos.com/#antonio-calzas",
+    "name": "Antonio Calzas",
+    "jobTitle": "Wedding Planner y Director Creativo"
   },
-  "serviceType": [
-    "Wedding Planner Galicia",
-    "Wedding Planner Madrid",
-    "Bodas en pazos Galicia",
-    "Bodas de lujo en Madrid",
-    "Organización de bodas exclusivas",
-    "Diseño editorial de bodas"
-  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios de Perfectos Prometidos",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Organización integral de bodas"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Organización parcial de bodas y dirección editorial"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Organización de bodas de domingo"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Coordinación del día de la boda y asesoría"
+        }
+      }
+    ]
+  },
   "sameAs": [
     "https://www.instagram.com/perfectosprometidos"
   ]
